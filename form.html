@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEEDBACK FORM</title>
+    <h1>Feedback Form</h1>
+    <link rel="stylesheet" href="xyz.css">
+    </head>
+
+<body>
+    <form action="http://localhost:3000/api/feedback" method="POST">
+        <div>
+            Name:&nbsp<input type="text" name="myName" id="name" required>
+        </div>
+        <br>
+        <div>
+            Gender:&nbsp Male<input type="radio" name="myGender" id="Gender"> Female<input type="radio" name="myGender" id="Gender"> Other<input type="radio" name="" myGender id="Gender">
+        </div>
+        <br>
+        <div>
+            Department:&nbsp<input type="text" name="" myDepartment id="Department" required>
+        </div>
+        <br>
+        <div>
+            Role:&nbsp<input type="text" name="myRole" id="role" required>
+        </div>
+        <br>
+        <div>
+            Email:&nbsp<input type="email" name="myEmail" id="email" required>
+        </div>
+        <br>
+        <div>
+            Date:&nbsp<input type="date" name="myDate" id="date" required>
+        </div>
+        <br>
+        <div>
+            Are you Eligible:<br><input type="checkbox" checked name="myEligibilty" id="Eligible">
+        </div>
+        <br>
+        <div>
+            <label for="issue">Issues Related to:</label>
+            <select name="myName" id="issue">
+                <option name="xyz">&nbsp</option>
+                <option value="food">Food</option>
+                <option value="clean">Cleanliness</option>
+                <option value="work">Working Environment</option>
+                <option value="behave">Behavioural Issues</option>
+                <option value="all">All of the above</option>
+
+            </select>
+        </div>
+        <br>
+        <div>
+            Describe your Issues: <br><textarea name="myText" col="30" rows="10" id="issue">
+            </textarea>
+        </div>
+        <br>
+        <div>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+
+</body>
+</html>

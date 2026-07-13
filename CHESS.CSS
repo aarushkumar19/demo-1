@@ -1,0 +1,335 @@
+*{
+    margin: 0;
+}
+
+html,body {
+    height: 100vh;
+    width: 100%;
+}
+#maincontainer{
+    height: 100vh;
+    width: 100%;
+}
+
+/* #container1{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container2{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container3{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container4{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container5{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container6{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container7{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container8{
+    width: 100%;
+    height: 12.5%;
+    border: 1px solid black;
+}
+#container1 #box1 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container1 #box2 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container1 #box3 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container1 #box4 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container1 #box5 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container1 #box6 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container1 #box7 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container1 #box8 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container2 #box1 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container2 #box2 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container2 #box3 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container2 #box4 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container2 #box5 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container2 #box6 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container2 #box7 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container2 #box8 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container3 #box1 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container3 #box2 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container3 #box3 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container3 #box4 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container3 #box5 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container3 #box6 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+}
+#container3 #box7 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: black;
+}
+#container3 #box8 {
+    width: 12.5%;
+    height: 100vh;
+    background-color: white;
+} */
+
+
+/* #box1 {
+    width: 12.5%;
+    height:100%;
+    background-color:black;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+
+}
+#box2 {
+    width: 100vh;
+    height:100%;
+    background-color: white;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+
+}
+
+#box3 {
+    width:100vh;
+    height: 12.5%;
+    background-color: black;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+
+}
+
+#box4 {
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+}
+
+#box5 {
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+}
+
+#box6 {
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+}
+
+#box7 {
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+}
+
+#box8 {
+    width: 100vh;
+    height: 12.5%;
+    background-color: white;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    bottom: 8px;
+    right: 8px;
+
+}
+/* body {
+    margin-bottom: 0px;
+    margin-right: 1px;
+} */
+/* #container1{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#container2{
+    display:flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+#container3{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#container4{
+    display:flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+#container5{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#container6{
+    display:flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+#container7{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#container8{
+    display:flex;
+    flex-direction:row-reverse;
+    justify-content: center;
+} */
+/* html{
+    right:0;
+} */ */
+ 
+
+.class1{
+      height:150px;
+      width:150px;
+      border:1px solid black;
+      background-color: black;
+ }
+ .class2{
+    height:150px;
+    width:150px;
+    border:1px solid black;
+    background-color: white;
+ }
+ .container1 {
+    display:flex;
+    flex-direction: row;
+
+ }
+ .container2 {
+    display:flex;
+    flex-direction: row-reverse;
+ }
